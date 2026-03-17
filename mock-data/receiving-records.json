@@ -1,0 +1,60 @@
+[
+  {
+    "id": "RR20260316001",
+    "purchaseRequestId": "PR20260317001",
+    "arrivalDate": "2026-03-16",
+    "supplierId": "S002",
+    "warehouse": "原药材仓",
+    "status": "passed",
+    "inspectorId": "U003",
+    "receivedBy": "U004",
+    "batchNo": "DG20260316A",
+    "temperature": "20C",
+    "items": [
+      {
+        "materialId": "M002",
+        "materialName": "当归",
+        "orderedQty": 240,
+        "receivedQty": 238,
+        "qualifiedQty": 236,
+        "rejectedQty": 2,
+        "unit": "kg",
+        "inspectionResult": "色泽正常，水分合格，杂质轻微超出2kg已剔除。"
+      }
+    ]
+  },
+  {
+    "id": "RR20260317001",
+    "purchaseRequestId": "PR20260317002",
+    "arrivalDate": "2026-03-17",
+    "supplierId": "S004",
+    "warehouse": "原药材仓",
+    "status": "pending_inspection",
+    "inspectorId": "U003",
+    "receivedBy": "U004",
+    "batchNo": "FLSQ20260317B",
+    "temperature": "19C",
+    "items": [
+      {
+        "materialId": "M004",
+        "materialName": "茯苓",
+        "orderedQty": 300,
+        "receivedQty": 300,
+        "qualifiedQty": 0,
+        "rejectedQty": 0,
+        "unit": "kg",
+        "inspectionResult": ""
+      },
+      {
+        "materialId": "M008",
+        "materialName": "三七",
+        "orderedQty": 74,
+        "receivedQty": 74,
+        "qualifiedQty": 0,
+        "rejectedQty": 0,
+        "unit": "kg",
+        "inspectionResult": ""
+      }
+    ]
+  }
+]

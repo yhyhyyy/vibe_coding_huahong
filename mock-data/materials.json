@@ -1,0 +1,98 @@
+[
+  {
+    "id": "M001",
+    "name": "黄芪",
+    "category": "根茎类",
+    "specification": "统货",
+    "unit": "kg",
+    "origin": "甘肃",
+    "defaultSupplierId": "S001",
+    "lastPurchasePrice": 36.5,
+    "safetyStock": 300,
+    "currentStock": 420
+  },
+  {
+    "id": "M002",
+    "name": "当归",
+    "category": "根茎类",
+    "specification": "片选",
+    "unit": "kg",
+    "origin": "甘肃",
+    "defaultSupplierId": "S002",
+    "lastPurchasePrice": 48,
+    "safetyStock": 180,
+    "currentStock": 110
+  },
+  {
+    "id": "M003",
+    "name": "党参",
+    "category": "根茎类",
+    "specification": "中条",
+    "unit": "kg",
+    "origin": "甘肃",
+    "defaultSupplierId": "S002",
+    "lastPurchasePrice": 62,
+    "safetyStock": 220,
+    "currentStock": 260
+  },
+  {
+    "id": "M004",
+    "name": "茯苓",
+    "category": "菌核类",
+    "specification": "丁",
+    "unit": "kg",
+    "origin": "云南",
+    "defaultSupplierId": "S004",
+    "lastPurchasePrice": 28.5,
+    "safetyStock": 200,
+    "currentStock": 95
+  },
+  {
+    "id": "M005",
+    "name": "甘草",
+    "category": "根类",
+    "specification": "切片",
+    "unit": "kg",
+    "origin": "内蒙古",
+    "defaultSupplierId": "S003",
+    "lastPurchasePrice": 24,
+    "safetyStock": 260,
+    "currentStock": 310
+  },
+  {
+    "id": "M006",
+    "name": "白术",
+    "category": "根茎类",
+    "specification": "个",
+    "unit": "kg",
+    "origin": "浙江",
+    "defaultSupplierId": "S003",
+    "lastPurchasePrice": 34,
+    "safetyStock": 150,
+    "currentStock": 80
+  },
+  {
+    "id": "M007",
+    "name": "黄芩",
+    "category": "根类",
+    "specification": "片",
+    "unit": "kg",
+    "origin": "山西",
+    "defaultSupplierId": "S002",
+    "lastPurchasePrice": 31.5,
+    "safetyStock": 180,
+    "currentStock": 200
+  },
+  {
+    "id": "M008",
+    "name": "三七",
+    "category": "根类",
+    "specification": "20头",
+    "unit": "kg",
+    "origin": "云南",
+    "defaultSupplierId": "S004",
+    "lastPurchasePrice": 122,
+    "safetyStock": 90,
+    "currentStock": 45
+  }
+]

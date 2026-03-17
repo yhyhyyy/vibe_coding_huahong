@@ -1,0 +1,94 @@
+[
+  {
+    "id": "PR20260317001",
+    "requestDate": "2026-03-12",
+    "department": "生产部",
+    "requestedBy": "U005",
+    "supplierId": "S002",
+    "status": "approved",
+    "priority": "high",
+    "reason": "当归库存低于安全库存，需补充下一批生产用料。",
+    "totalAmount": 11520,
+    "items": [
+      {
+        "materialId": "M002",
+        "materialName": "当归",
+        "quantity": 240,
+        "unit": "kg",
+        "unitPrice": 48,
+        "amount": 11520
+      }
+    ]
+  },
+  {
+    "id": "PR20260317002",
+    "requestDate": "2026-03-13",
+    "department": "生产部",
+    "requestedBy": "U005",
+    "supplierId": "S004",
+    "status": "receiving",
+    "priority": "medium",
+    "reason": "茯苓和三七备货不足，需补足本周订单生产需求。",
+    "totalAmount": 17460,
+    "items": [
+      {
+        "materialId": "M004",
+        "materialName": "茯苓",
+        "quantity": 300,
+        "unit": "kg",
+        "unitPrice": 28.2,
+        "amount": 8460
+      },
+      {
+        "materialId": "M008",
+        "materialName": "三七",
+        "quantity": 74,
+        "unit": "kg",
+        "unitPrice": 121.62,
+        "amount": 9000
+      }
+    ]
+  },
+  {
+    "id": "PR20260317003",
+    "requestDate": "2026-03-15",
+    "department": "生产部",
+    "requestedBy": "U005",
+    "supplierId": "S003",
+    "status": "pending_approval",
+    "priority": "medium",
+    "reason": "白术库存不足，需补充月度需求。",
+    "totalAmount": 6800,
+    "items": [
+      {
+        "materialId": "M006",
+        "materialName": "白术",
+        "quantity": 200,
+        "unit": "kg",
+        "unitPrice": 34,
+        "amount": 6800
+      }
+    ]
+  },
+  {
+    "id": "PR20260317004",
+    "requestDate": "2026-03-16",
+    "department": "生产部",
+    "requestedBy": "U005",
+    "supplierId": "S001",
+    "status": "draft",
+    "priority": "low",
+    "reason": "黄芪常规月度备货申请，等待采购员补充报价。",
+    "totalAmount": 5475,
+    "items": [
+      {
+        "materialId": "M001",
+        "materialName": "黄芪",
+        "quantity": 150,
+        "unit": "kg",
+        "unitPrice": 36.5,
+        "amount": 5475
+      }
+    ]
+  }
+]

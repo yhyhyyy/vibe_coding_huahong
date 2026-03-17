@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>华弘中医药采购验收入库协同系统</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">HUAHONG TCM</p>
+          <h1>采购验收入库协同系统</h1>
+          <p class="brand-copy">减少重复填写，压缩审批等待，把纸面流程变成可追踪的在线协作。</p>
+        </div>
+        <nav class="nav">
+          <button class="nav-link active" data-view="dashboard">首页总览</button>
+          <button class="nav-link" data-view="purchase">采购申请</button>
+          <button class="nav-link" data-view="receiving">到货验收</button>
+          <button class="nav-link" data-view="inventory">仓库入库</button>
+          <button class="nav-link" data-view="trace">批次追溯</button>
+        </nav>
+        <section class="sidebar-card">
+          <h2>演示重点</h2>
+          <ul>
+            <li>基础数据只录一次，单据自动联动</li>
+            <li>审批状态、质检状态、入库状态全程可见</li>
+            <li>批次号一键追溯采购、验收和库存位置</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">Demo Workspace</p>
+            <h2 id="page-title">首页总览</h2>
+            <p id="page-subtitle">查看待办、低库存预警和最近业务流转，快速定位最耗时的流程环节。</p>
+          </div>
+          <div class="hero-actions">
+            <button class="primary-btn" id="focus-pending">查看待审批单据</button>
+            <button class="secondary-btn" id="open-latest">打开最新到货记录</button>
+          </div>
+        </header>
+
+        <section id="dashboard-view" class="view active"></section>
+        <section id="purchase-view" class="view"></section>
+        <section id="receiving-view" class="view"></section>
+        <section id="inventory-view" class="view"></section>
+        <section id="trace-view" class="view"></section>
+      </main>
+    </div>
+
+    <script src="./mock-data/data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

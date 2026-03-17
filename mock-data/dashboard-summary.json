@@ -1,0 +1,40 @@
+{
+  "date": "2026-03-17",
+  "todoCounts": {
+    "pendingApproval": 1,
+    "pendingInspection": 1,
+    "waitingInbound": 1,
+    "lowStockMaterials": 4
+  },
+  "lowStockMaterials": [
+    {
+      "materialId": "M002",
+      "materialName": "当归",
+      "currentStock": 110,
+      "safetyStock": 180
+    },
+    {
+      "materialId": "M004",
+      "materialName": "茯苓",
+      "currentStock": 95,
+      "safetyStock": 200
+    },
+    {
+      "materialId": "M006",
+      "materialName": "白术",
+      "currentStock": 80,
+      "safetyStock": 150
+    },
+    {
+      "materialId": "M008",
+      "materialName": "三七",
+      "currentStock": 45,
+      "safetyStock": 90
+    }
+  ],
+  "recentActivities": [
+    "PR20260317003 已提交，等待采购主管审批。",
+    "RR20260317001 到货完成，等待质检。",
+    "IT20260316001 已完成入库，批次 DG20260316A。"
+  ]
+}

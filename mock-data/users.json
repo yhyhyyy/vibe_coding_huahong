@@ -1,0 +1,50 @@
+[
+  {
+    "id": "U001",
+    "name": "陈晓岚",
+    "role": "采购员",
+    "department": "采购部",
+    "phone": "13800001001",
+    "email": "chen.xiaolan@huahong.example"
+  },
+  {
+    "id": "U002",
+    "name": "赵国良",
+    "role": "采购主管",
+    "department": "采购部",
+    "phone": "13800001002",
+    "email": "zhao.guoliang@huahong.example"
+  },
+  {
+    "id": "U003",
+    "name": "林书怡",
+    "role": "质检员",
+    "department": "质量部",
+    "phone": "13800001003",
+    "email": "lin.shuyi@huahong.example"
+  },
+  {
+    "id": "U004",
+    "name": "孙建安",
+    "role": "仓库管理员",
+    "department": "仓储部",
+    "phone": "13800001004",
+    "email": "sun.jianan@huahong.example"
+  },
+  {
+    "id": "U005",
+    "name": "周明慧",
+    "role": "生产主管",
+    "department": "生产部",
+    "phone": "13800001005",
+    "email": "zhou.minghui@huahong.example"
+  },
+  {
+    "id": "U006",
+    "name": "何启文",
+    "role": "总经理",
+    "department": "管理层",
+    "phone": "13800001006",
+    "email": "he.qiwen@huahong.example"
+  }
+]

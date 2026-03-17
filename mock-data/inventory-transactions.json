@@ -1,0 +1,48 @@
+[
+  {
+    "id": "IT20260316001",
+    "type": "inbound",
+    "relatedRecordId": "RR20260316001",
+    "warehouse": "原药材仓",
+    "operatorId": "U004",
+    "transactionDate": "2026-03-16",
+    "status": "completed",
+    "items": [
+      {
+        "materialId": "M002",
+        "materialName": "当归",
+        "quantity": 236,
+        "unit": "kg",
+        "batchNo": "DG20260316A",
+        "locationCode": "A-01-03"
+      }
+    ]
+  },
+  {
+    "id": "IT20260317002",
+    "type": "inbound",
+    "relatedRecordId": "RR20260317001",
+    "warehouse": "原药材仓",
+    "operatorId": "U004",
+    "transactionDate": "2026-03-17",
+    "status": "waiting_quality_release",
+    "items": [
+      {
+        "materialId": "M004",
+        "materialName": "茯苓",
+        "quantity": 300,
+        "unit": "kg",
+        "batchNo": "FLSQ20260317B",
+        "locationCode": "B-02-01"
+      },
+      {
+        "materialId": "M008",
+        "materialName": "三七",
+        "quantity": 74,
+        "unit": "kg",
+        "batchNo": "FLSQ20260317B",
+        "locationCode": "B-03-02"
+      }
+    ]
+  }
+]

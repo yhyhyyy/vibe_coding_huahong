@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S001",
+    "name": "亳州本草药业有限公司",
+    "contactName": "王建中",
+    "contactPhone": "13688880001",
+    "province": "安徽省",
+    "city": "亳州市",
+    "address": "谯城区药都大道88号",
+    "licenseNo": "AH-SUP-2024-001",
+    "rating": "A",
+    "mainMaterials": ["黄芪", "党参", "当归"]
+  },
+  {
+    "id": "S002",
+    "name": "岷县陇源中药材合作社",
+    "contactName": "马德福",
+    "contactPhone": "13688880002",
+    "province": "甘肃省",
+    "city": "定西市",
+    "address": "岷县工业园区6号",
+    "licenseNo": "GS-SUP-2024-014",
+    "rating": "A",
+    "mainMaterials": ["当归", "党参", "黄芩"]
+  },
+  {
+    "id": "S003",
+    "name": "安国仁和饮片供应中心",
+    "contactName": "刘雪梅",
+    "contactPhone": "13688880003",
+    "province": "河北省",
+    "city": "保定市",
+    "address": "安国市药材市场B区12号",
+    "licenseNo": "HB-SUP-2024-021",
+    "rating": "B",
+    "mainMaterials": ["茯苓", "甘草", "白术"]
+  },
+  {
+    "id": "S004",
+    "name": "云南云草生态农业有限公司",
+    "contactName": "段春梅",
+    "contactPhone": "13688880004",
+    "province": "云南省",
+    "city": "昆明市",
+    "address": "呈贡区春融街189号",
+    "licenseNo": "YN-SUP-2024-009",
+    "rating": "A",
+    "mainMaterials": ["三七", "茯苓", "白术"]
+  }
+]
