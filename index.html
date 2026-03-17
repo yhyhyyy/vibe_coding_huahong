@@ -47,6 +47,7 @@
           <div class="hero-actions">
             <button class="primary-btn" id="focus-pending">查看待审批单据</button>
             <button class="secondary-btn" id="open-latest">打开最新到货记录</button>
+            <button class="secondary-btn" id="open-editor">新增或修改数据</button>
           </div>
         </header>
 
@@ -56,6 +57,31 @@
         <section id="inventory-view" class="view"></section>
         <section id="trace-view" class="view"></section>
       </main>
+    </div>
+
+    <div class="modal hidden" id="editor-modal">
+      <div class="modal-backdrop" id="editor-backdrop"></div>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Data Editor</p>
+            <h3 id="modal-title">数据编辑</h3>
+          </div>
+          <button class="icon-btn" id="close-editor" aria-label="关闭">×</button>
+        </div>
+        <div class="editor-tabs">
+          <button class="chip-btn active" data-editor-tab="purchase">采购单</button>
+          <button class="chip-btn" data-editor-tab="material">药材</button>
+          <button class="chip-btn" data-editor-tab="supplier">供应商</button>
+          <button class="chip-btn" data-editor-tab="sync">同步文件</button>
+        </div>
+        <div class="modal-body">
+          <section id="editor-purchase" class="editor-view active"></section>
+          <section id="editor-material" class="editor-view"></section>
+          <section id="editor-supplier" class="editor-view"></section>
+          <section id="editor-sync" class="editor-view"></section>
+        </div>
+      </div>
     </div>
 
     <script src="./mock-data/data.js"></script>
